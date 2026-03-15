@@ -11,4 +11,3 @@ Backend for generating infographic-style images from URLs using Firebase Functio
 - Install dependencies and set up Firebase per your environment.
 - Configure the Gemini API key with:
   - `firebase functions:config:set gemini.key="YOUR_KEY"`
-
